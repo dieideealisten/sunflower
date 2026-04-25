@@ -1,4 +1,4 @@
-# sunflower WordPress Theme
+# sunflower/ideealisten WordPress Theme
 
  This is sunflower, a WordPress-Theme for the german green party. It is based on the starter theme [_s](https://underscores.me/).
 
